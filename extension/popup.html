@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Scrapy Buddy</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="root">
+    <header class="header">
+      <h1>Scrapy Buddy</h1>
+      <p id="hostname" class="hostname"></p>
+      <div class="view-tabs">
+        <button type="button" id="tab-page" class="view-tab active">Page Agents</button>
+        <button type="button" id="tab-console-pilot" class="view-tab">Console Pilot</button>
+      </div>
+    </header>
+    <section id="progress-section" class="progress-section" style="display: none;">
+      <h3 class="progress-title">Batch progress</h3>
+      <p id="progress-text" class="progress-text"></p>
+    </section>
+    <section class="section">
+      <div class="section-head">
+        <h2 id="section-title" class="section-title">Matching Page Agents</h2>
+        <button type="button" id="toggle-view" class="toggle-btn">Show all Page Agents</button>
+      </div>
+      <ul id="agent-list"></ul>
+      <p id="empty-msg" class="empty-msg"></p>
+    </section>
+    <div id="feedback" class="feedback"></div>
+    <input type="file" id="input-file" accept=".csv,.xlsx,.xls" style="display: none">
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

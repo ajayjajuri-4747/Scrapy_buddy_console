@@ -1,0 +1,14 @@
+{
+  "name": "scrapy-buddy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-command setup and run for Scrapy Buddy",
+  "scripts": {
+    "install-all": "npm install --prefix backend && npm install --prefix dashboard",
+    "build": "npm run build --prefix backend",
+    "start": "npm run build --prefix backend && concurrently -n api,dash \"npm run start --prefix backend\" \"npm run dev --prefix dashboard\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

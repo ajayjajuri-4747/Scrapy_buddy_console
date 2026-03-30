@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Scrapy Buddy",
+  "version": "1.0.0",
+  "description": "Local browser scripting – run and schedule page scripts from your dashboard",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs",
+    "downloads"
+  ],
+  "host_permissions": [
+    "http://localhost:4000/*",
+    "https://*/*",
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Scrapy Buddy",
+    "default_popup": "popup.html"
+  }
+}
